@@ -1,0 +1,77 @@
+﻿<Window x:Class="BusEtdWpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BusEtdWpf"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="640" Width="960" WindowStyle="None" AllowsTransparency="True">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid Name="TopBarGrid" Grid.Row="0" Grid.ColumnSpan="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="100px"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="3*"/>
+                <ColumnDefinition Width="3*"/>
+                <ColumnDefinition Width="4*"/>
+            </Grid.ColumnDefinitions>
+            <Border Grid.Row="0" Grid.ColumnSpan="4" Background="Red" />
+            <TextBlock Name="DateTxt" Grid.Column="0" Text="" FontSize="40" HorizontalAlignment="Center"  Margin="0,0,0,0" VerticalAlignment="Center"  Foreground="White"  FontWeight="Bold"/>
+            <TextBlock Name="TimeTxt" Grid.Column="1" Text="" FontSize="40" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="White" FontWeight="Bold"/>
+            <WrapPanel Name="WeatherWp" Grid.Column="2" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,20,0">
+                <TextBlock Name="TempTxt" Grid.Column="0" Text="" FontSize="40" HorizontalAlignment="Center"  Margin="0,0,0,0" VerticalAlignment="Center"  Foreground="White"  FontWeight="Bold"/>
+                <Border Name="WeatherB1" Height="80" Width="80" Background="Navy" CornerRadius="20" Margin="10,0,0,0" Visibility="Collapsed">
+                    <Image Name="WeatherIcon1" Width="80px" Height="80px" />
+                </Border>
+                <Border Name="WeatherB2" Height="80" Width="80" Background="Navy" CornerRadius="20" Margin="10,0,0,0" Visibility="Collapsed">
+                    <Image Name="WeatherIcon2" Width="80px" Height="80px" />
+                </Border>
+                <Border Name="WeatherB3" Height="80" Width="80" Background="Navy" CornerRadius="20" Margin="10,0,0,0" Visibility="Collapsed">
+                    <Image Name="WeatherIcon3" Width="80px" Height="80px" />
+                </Border>
+            </WrapPanel>
+        </Grid>
+        <Grid Grid.Row="1" Grid.Column="0" >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="540px"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="660px"/>
+            </Grid.ColumnDefinitions>
+            <Border Background="GhostWhite" BorderBrush="Black" BorderThickness="1" >
+                <!--<Image Name="MainImage" Width="654px" Height="534px" HorizontalAlignment="Left" VerticalAlignment="Top">
+                </Image>-->
+                <StackPanel Name="MtrTtntPanel" Width="654px" Height="534px" HorizontalAlignment="Left" VerticalAlignment="Top">
+                </StackPanel>
+            </Border>
+        </Grid>
+        <Grid Grid.Row="1" Grid.Column="1" >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="540px"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="300px"/>
+            </Grid.ColumnDefinitions>
+            <Border Background="GhostWhite" BorderBrush="Black" BorderThickness="1">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <!--<RowDefinition Height="50px"/>-->
+                    </Grid.RowDefinitions>
+                    <StackPanel Name="RightPanel" Grid.Row="0" Height="540px" Background="GhostWhite">
+                    </StackPanel>
+                    <Button Grid.Row="0" FontFamily="Calibri" FontWeight="Bold" VerticalAlignment="Bottom" VerticalContentAlignment="Center" Height="40px" Content="CLOSE" FontSize="30" Margin="0,0,0,1" Click="Button_Click" Opacity="0.3"></Button>
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

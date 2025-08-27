@@ -1,0 +1,23 @@
+﻿<UserControl x:Class="BusEtdWpf.MtrTtntControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:BusEtdWpf"
+             mc:Ignorable="d" 
+             d:DesignHeight="60" d:DesignWidth="654" Background="White">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="132px"/>
+            <ColumnDefinition Width="3*"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="1*"/>
+        </Grid.ColumnDefinitions>
+        <Ellipse Name="PlatformColorEllipse" Grid.Column="0" Height="54" Width="54" Margin="0,0,0,0" Stroke="#00AB4E" Fill="#00AB4E" VerticalAlignment="Center"/>
+        <TextBlock FontFamily= "Noto Sans" Grid.Column="0" Name="PlatformNumtext" Margin="0,5,0,0" FontSize="50" Text="1" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center" VerticalAlignment="Center" />
+        <TextBlock Grid.Column="1" FontFamily= "Noto Sans" FontWeight="DemiBold" Text="調景嶺" FontSize="46" Name="DestTxt" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="10,10,0,0"/>
+        <TextBlock Grid.Column="2" FontFamily= "Noto Sans" FontWeight="DemiBold" Text="123" FontSize="46" Name="EtdMinTxt" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="10,10,0,0"/>
+        <TextBlock Grid.Column="3" FontFamily= "Noto Sans" FontWeight="DemiBold" Text="分鐘" FontSize="36" Name="MinTxt" HorizontalAlignment="Right" VerticalAlignment="Center"  Margin="10,10,0,0"/>
+    </Grid>
+
+</UserControl>
